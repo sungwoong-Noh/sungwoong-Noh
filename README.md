@@ -53,9 +53,9 @@
 
 <div align="center">
 
-![Stats](https://github-readme-stats.vercel.app/api?username=sungwoong-Noh&show_icons=true&hide_border=true&count_private=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=sungwoong-Noh&layout=compact&hide_border=true)
+![Stats](https://github-readme-stats.vercel.app/api?username=sungwoong-Noh&show_icons=true&hide_border=true&count_private=true&theme=transparent&disable_animations=true)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=sungwoong-Noh&layout=compact&hide_border=true&theme=transparent&disable_animations=true)
 
-![Streak](https://streak-stats.demolab.com?user=sungwoong-Noh&hide_border=true)
+![Streak](https://streak-stats.demolab.com?user=sungwoong-Noh&hide_border=true&theme=transparent&disable_animations=true)
 
 </div>
