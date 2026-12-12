@@ -4,7 +4,7 @@
 
 **문제를 구조로 풀고, 결정을 문서로 남기는 개발자**
 
-[![Blog](https://img.shields.io/badge/Blog-sungwoong--Noh.github.io-181717?style=flat-square&logo=github)](https://sungwoong-Noh.github.io)
+[![Blog](https://img.shields.io/badge/Blog-sw--noh.tistory.com-EB531F?style=flat-square&logo=tistory&logoColor=white)](https://sw-noh.tistory.com)
 
 </div>
 
